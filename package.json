@@ -1,0 +1,19 @@
+{
+  "name": "notebooklm-slide-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local browser automation for generating NotebookLM Slide Deck PPTX files.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node src/cli.js check --config config.local.json",
+    "ui": "node src/cli.js ui --config config.local.json --open",
+    "run": "node src/cli.js run --config config.local.json"
+  },
+  "dependencies": {
+    "playwright": "latest"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

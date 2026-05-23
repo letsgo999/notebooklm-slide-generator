@@ -1,0 +1,8 @@
+Create a polished lecture slide deck from the uploaded source.
+
+Requirements:
+- Use clear English slide titles.
+- Preserve the source's core argument and teaching sequence.
+- Prefer concise bullets over long paragraphs.
+- Add practical examples when the source implies them.
+- Make the deck suitable for a 60-90 minute lecture.
