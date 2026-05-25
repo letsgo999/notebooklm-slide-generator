@@ -1,0 +1,27 @@
+{
+  "notebookUrl": "https://notebooklm.google.com/",
+  "sourceFiles": [
+    "sources/lecture-notes.pdf"
+  ],
+  "promptFile": "prompt.example.txt",
+  "outputDir": "outputs",
+  "preparedSourcesDir": "prepared-sources",
+  "downloadFileName": "lecture-slide-deck.pptx",
+  "browserProfileDir": ".browser-profile",
+  "logsDir": "logs",
+  "headless": false,
+  "pptxConversion": {
+    "enabled": true,
+    "method": "auto"
+  },
+  "browser": {
+    "chromiumSandbox": true,
+    "connectOverCdp": true,
+    "remoteDebuggingPort": 9222
+  },
+  "timeouts": {
+    "sourceReadyMs": 600000,
+    "deckReadyMs": 1800000,
+    "loginPauseMs": 300000
+  }
+}

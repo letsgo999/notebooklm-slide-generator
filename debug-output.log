@@ -1,0 +1,6 @@
+
+> notebooklm-slide-generator@0.1.0 ui
+> node src/cli.js ui --config config.local.json --open
+
+Config UI: http://127.0.0.1:3173
+Editing: D:\codex\notebooklm-slide-generator\config.local.json

@@ -1,0 +1,12 @@
+node_modules/
+
+.browser-profile/
+downloads/
+logs/
+outputs/
+prepared-sources/
+
+config.local.json
+sources/
+*.tmp
+*.crdownload
